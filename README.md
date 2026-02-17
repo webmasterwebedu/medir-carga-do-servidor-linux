@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Monitoramento de Carga do Servidor
 
 ## 📋 Descrição
@@ -55,7 +56,7 @@ Altere o valor no meta tag `http-equiv="refresh"`:
 
 Modifique o valor no código PHP:
 ```php
-if($loadAverage[0] >= 25){  // Alterar 25 para o valor desejado
+if($loadAverage[0] >= 25){  // Alterar 25 para o valor desejado.
 ```
 
 ## 📊 Entendendo a Carga Média
